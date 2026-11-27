@@ -1,6 +1,6 @@
 # 👩🏻‍💻 Carlos Emanuel
 
-**`Desenvolvedor Front-end`**
+**`Desenvolvedor Full-Stack`**
 
 Me chamo Carlos Emanuel, tenho 20 anos e sou desenvolvedor Front-end focado no ecossistema JavaScript, TypeScript e React.
 
